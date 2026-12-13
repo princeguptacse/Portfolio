@@ -10,7 +10,7 @@
 
 *Created as an individual project during my first year at **Bosscoder School of Technology***
 
-[GitHub Profile](https://github.com/princeguptacse)
+[Live Portfolio](https://princeguptacse.github.io/Portfolio/) · [GitHub Profile](https://github.com/princeguptacse)
 
 </div>
 
@@ -66,7 +66,6 @@ This personal portfolio website serves as a central hub showcasing my academic j
 portfolio/
 ├── index.html          # Main webpage structure
 ├── style.css           # Styling, responsive design, and theme rules
-├── script.js           # Interactive features and form validation
-├── README.md           # Project documentation
-└── images/
-    └── profile.jpg     # Profile photograph
+├── profile.jpg         # Profile photograph
+└── README.md           # Project documentation
+```
