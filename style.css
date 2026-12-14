@@ -174,9 +174,12 @@ section {
   gap: 20px;
 }
 
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
 .card:hover {
   transform: translateY(-5px);
-  transition: 0.3s;
 }
 
 .card img {
@@ -247,6 +250,30 @@ section {
   display: none;
   margin-top: 10px;
   font-size: 14px;
+}
+
+.more.open {
+  display: block;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.project-actions .btn {
+  margin-right: 0;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--main);
+  border: 1px solid var(--main);
 }
 
 .contact-wrap {
