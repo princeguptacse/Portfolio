@@ -10,8 +10,8 @@
 <body>
 
   <nav id="navbar">
-    <h2 class="logo">My Portfolio</h2>
-    <button id="menu-btn">Menu</button>
+    <h2 class="logo">Prince.dev</h2>
+    <button id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
     <ul id="nav-list">
       <li><a href="#home" class="nav-link active">Home</a></li>
       <li><a href="#about" class="nav-link">About</a></li>
@@ -22,7 +22,7 @@
       <li><a href="#achievements" class="nav-link">Achievements</a></li>
       <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
-    <button id="theme-btn">Dark</button>
+    <button id="theme-btn" aria-pressed="false">Dark</button>
   </nav>
 
   <section id="home">
@@ -31,20 +31,20 @@
     <div class="home-text">
       <p>Hi, I'm</p>
       <h1>Prince Gupta</h1>
-      <h3>First-Year CSE (AI &amp; ML) Student</h3>
-      <p>Welcome to my portfolio website! Have a look around to know more about me.</p>
-      <a href="#about" class="btn">About Me</a>
-      <a href="#projects" class="btn btn-light">View Projects</a>
+      <h3>B.Tech CSE (AI &amp; ML) Student · Bangalore</h3>
+      <p>Building applied AI tools, fraud &amp; cybersecurity platforms, and responsive web applications.</p>
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="https://github.com/princeguptacse" target="_blank" rel="noopener" class="btn btn-light">GitHub</a>
     </div>
   </section>
 
   <section id="about">
     <h2 class="title">About Me</h2>
     <div class="box">
-      <p>Hello! I am Prince, a first-year B.Tech CSE (AI &amp; ML) student. I started learning web development this year and I really enjoy making websites. I like solving problems and learning new things every day.</p>
-      <p><b>Interests:</b> Web development, programming, design</p>
-      <p><b>Hobbies:</b> Editing, badminton</p>
-      <p><b>My goal:</b> To become a problem solver and a software engineer.</p>
+      <p>Hello! I am Prince Gupta, a first-year B.Tech Computer Science and Engineering (AI &amp; ML) student at <b>Bosscoder School of Technology, Bangalore</b>. I enjoy building practical AI systems, security tools, and clean full-stack web applications while strengthening my foundation in Data Structures &amp; Algorithms.</p>
+      <p><b>Focus Areas:</b> Applied AI, Fraud &amp; Cyber Defense, Full-Stack Web Development</p>
+      <p><b>Core Stack:</b> Python, TypeScript, JavaScript, Java, HTML5, CSS3, Docker</p>
+      <p><b>Hobbies:</b> Video/photo editing, badminton</p>
     </div>
   </section>
 
@@ -54,7 +54,7 @@
       <div class="card">
         <h3>B.Tech Computer Science and Engineering (AI &amp; ML)</h3>
         <p>Department of CSE (AI &amp; ML) - 1st Year</p>
-        <p>Bosscoder School of Technology</p>
+        <p>Bosscoder School of Technology, Bangalore</p>
         <p class="year">2026 - Present</p>
       </div>
       <div class="card">
@@ -72,27 +72,27 @@
     <h2 class="title">My Skills</h2>
     <div class="skills-box">
       <div class="skill">
-        <p>HTML <span>70%</span></p>
-        <div class="bar"><div class="fill" style="width: 70%"></div></div>
-      </div>
-      <div class="skill">
-        <p>CSS <span>65%</span></p>
-        <div class="bar"><div class="fill" style="width: 65%"></div></div>
-      </div>
-      <div class="skill">
-        <p>JavaScript <span>50%</span></p>
-        <div class="bar"><div class="fill" style="width: 50%"></div></div>
-      </div>
-      <div class="skill">
-        <p>Python <span>60%</span></p>
-        <div class="bar"><div class="fill" style="width: 60%"></div></div>
-      </div>
-      <div class="skill">
-        <p>Communication <span>75%</span></p>
+        <p>Python <span>75%</span></p>
         <div class="bar"><div class="fill" style="width: 75%"></div></div>
       </div>
       <div class="skill">
-        <p>Teamwork <span>80%</span></p>
+        <p>TypeScript &amp; JavaScript <span>70%</span></p>
+        <div class="bar"><div class="fill" style="width: 70%"></div></div>
+      </div>
+      <div class="skill">
+        <p>HTML5 &amp; CSS3 <span>80%</span></p>
+        <div class="bar"><div class="fill" style="width: 80%"></div></div>
+      </div>
+      <div class="skill">
+        <p>Java (OOP &amp; DSA) <span>65%</span></p>
+        <div class="bar"><div class="fill" style="width: 65%"></div></div>
+      </div>
+      <div class="skill">
+        <p>Docker, Git &amp; GitHub <span>70%</span></p>
+        <div class="bar"><div class="fill" style="width: 70%"></div></div>
+      </div>
+      <div class="skill">
+        <p>Problem Solving &amp; Teamwork <span>80%</span></p>
         <div class="bar"><div class="fill" style="width: 80%"></div></div>
       </div>
     </div>
@@ -102,12 +102,55 @@
     <h2 class="title">My Projects</h2>
     <div class="grid">
       <div class="card">
-        <img src="images/project1.png" alt="portfolio project" onerror="this.src='https://placehold.co/400x220?text=Portfolio'">
-        <h3>Portfolio Website</h3>
-        <p>My personal website with dark mode and a contact form.</p>
-        <p class="tech">HTML, CSS, JavaScript</p>
-        <button class="btn details-btn">View Details</button>
-        <p class="more">This project has 8 sections, a theme switch, skill bars and form validation. I made it for my college assignment.</p>
+        <img src="images/voiceops-desk.svg" alt="VoiceOps Desk preview">
+        <h3>VoiceOps Desk</h3>
+        <p>AI-powered Voice Support &amp; Incident Triage Desk converting inbound calls into P1/P2/P3 tickets, SLA timers, runbooks &amp; spoken briefings.</p>
+        <p class="tech">Python · Docker · AI Triage</p>
+        <div class="project-actions">
+          <a href="https://voiceops-desk-p56c.vercel.app" target="_blank" rel="noopener" class="btn">Live Demo</a>
+          <a href="https://github.com/princeguptacse/voiceops-desk" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          <button class="btn btn-outline details-btn" aria-expanded="false">View Details</button>
+        </div>
+        <p class="more">Designed to triage inbound support calls into prioritized incident tickets with automated SLA timers and spoken briefings; runs via Docker with zero external API keys required.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/awaazcheck.svg" alt="AwaazCheck preview">
+        <h3>AwaazCheck</h3>
+        <p>AI-powered digital fraud detection &amp; voice authenticity verification platform built to analyze suspicious audio and content.</p>
+        <p class="tech">TypeScript · AI Verification · Vercel</p>
+        <div class="project-actions">
+          <a href="https://awaaz-check-x4p1.vercel.app" target="_blank" rel="noopener" class="btn">Live Demo</a>
+          <a href="https://github.com/princeguptacse/AwaazCheck" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          <button class="btn btn-outline details-btn" aria-expanded="false">View Details</button>
+        </div>
+        <p class="more">Built in TypeScript to help users detect potential voice spoofing and digital fraud signals through a fast web verification workflow.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/threatiq.svg" alt="ThreatIQ preview">
+        <h3>ThreatIQ</h3>
+        <p>AI-powered cybersecurity platform for scam detection, phishing awareness, link analysis, password safety, and digital privacy.</p>
+        <p class="tech">JavaScript · Cybersecurity · Vercel</p>
+        <div class="project-actions">
+          <a href="https://threatiq01.vercel.app" target="_blank" rel="noopener" class="btn">Live Demo</a>
+          <a href="https://github.com/princeguptacse/threatIQ" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          <button class="btn btn-outline details-btn" aria-expanded="false">View Details</button>
+        </div>
+        <p class="more">Combines suspicious link checking, phishing pattern education, and password hygiene tools in an accessible cybersecurity web app.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/portfolio.svg" alt="Personal Portfolio preview">
+        <h3>Personal Portfolio &amp; WebDevLab</h3>
+        <p>Responsive personal portfolio website paired with hands-on HTML, CSS, Flexbox, Grid, and JavaScript practicals.</p>
+        <p class="tech">HTML5 · CSS3 · JavaScript · Git</p>
+        <div class="project-actions">
+          <a href="https://github.com/princeguptacse/Portfolio" target="_blank" rel="noopener" class="btn">Portfolio Repo</a>
+          <a href="https://github.com/princeguptacse/WebDevLab" target="_blank" rel="noopener" class="btn btn-outline">WebDevLab</a>
+          <button class="btn btn-outline details-btn" aria-expanded="false">View Details</button>
+        </div>
+        <p class="more">Features 8 structured sections, persistent Dark/Light theme switching, scroll-spy active navigation, project detail toggles, and client-side contact form validation.</p>
       </div>
     </div>
   </section>
@@ -115,16 +158,29 @@
   <section id="hobbies">
     <h2 class="title">Hobbies and Interests</h2>
     <div class="grid">
-      <div class="card center"><h3>Editing</h3><p>I like editing videos and photos.</p></div>
-      <div class="card center"><h3>Badminton</h3><p>I play badminton to stay active and fresh.</p></div>
+      <div class="card center"><h3>Editing</h3><p>I enjoy video and photo editing and visual storytelling.</p></div>
+      <div class="card center"><h3>Badminton</h3><p>Playing badminton keeps me active, focused, and energized.</p></div>
     </div>
   </section>
 
   <section id="achievements">
     <h2 class="title">Achievements</h2>
     <div class="grid">
-      <div class="card center"><h3>Admission to Bosscoder School of Technology</h3><p>Joined B.Tech CSE (AI &amp; ML) as a first-year student.</p><p class="year">2026</p></div>
-      <div class="card center"><h3>Personal Portfolio Website</h3><p>Built my own portfolio website using HTML, CSS and JavaScript.</p><p class="year">2026</p></div>
+      <div class="card center">
+        <h3>Shaildrishti — SIH 2026</h3>
+        <p>Engineered an AI-driven landslide early-warning and risk-monitoring concept for Northeast India.</p>
+        <p class="year">2026</p>
+      </div>
+      <div class="card center">
+        <h3>Applied AI &amp; Web Deployments</h3>
+        <p>Shipped VoiceOps Desk, AwaazCheck, and ThreatIQ live on Vercel and GitHub Pages.</p>
+        <p class="year">2026</p>
+      </div>
+      <div class="card center">
+        <h3>B.Tech CSE (AI &amp; ML)</h3>
+        <p>Admitted to Bosscoder School of Technology, Bangalore.</p>
+        <p class="year">2026</p>
+      </div>
     </div>
   </section>
 
@@ -132,21 +188,22 @@
     <h2 class="title">Contact Me</h2>
     <div class="contact-wrap">
       <div class="box">
-        <p>Email: princeguptauser@gmail.com</p>
-        <p>Phone: +91 9303131381</p>
-        <p><a href="https://github.com/princeguptacse" target="_blank">GitHub</a></p>
+        <p><b>Email:</b> <a href="mailto:princeguptauser@gmail.com">princeguptauser@gmail.com</a></p>
+        <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/prince-gupta-0b4b32307" target="_blank" rel="noopener">prince-gupta-0b4b32307</a></p>
+        <p><b>GitHub:</b> <a href="https://github.com/princeguptacse" target="_blank" rel="noopener">@princeguptacse</a></p>
+        <p><b>Location:</b> Bangalore, Karnataka, India</p>
       </div>
 
-      <form id="contact-form">
-        <label>Name</label>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
         <input type="text" id="name" placeholder="Enter your name">
         <p class="error" id="name-error"></p>
 
-        <label>Email</label>
-        <input type="text" id="email" placeholder="Enter your email">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
         <p class="error" id="email-error"></p>
 
-        <label>Message</label>
+        <label for="message">Message</label>
         <textarea id="message" rows="4" placeholder="Write your message"></textarea>
         <p class="error" id="message-error"></p>
 
@@ -157,7 +214,7 @@
   </section>
 
   <footer>
-    <p>Made by Prince Gupta | 2026</p>
+    <p>Built by Prince Gupta · 2026</p>
   </footer>
 
   <script src="script.js"></script>

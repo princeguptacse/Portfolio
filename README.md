@@ -8,9 +8,9 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-*Created as an individual project during my first year at **Bosscoder School of Technology***
+*Built during my first year at **Bosscoder School of Technology, Bangalore***
 
-[Live Portfolio](https://princeguptacse.github.io/Portfolio/) · [GitHub Profile](https://github.com/princeguptacse)
+[Live Portfolio](https://princeguptacse.github.io/Portfolio/) · [GitHub Profile](https://github.com/princeguptacse) · [LinkedIn](https://www.linkedin.com/in/prince-gupta-0b4b32307)
 
 </div>
 
@@ -20,52 +20,34 @@
 | :--- | :--- |
 | **Name** | Prince Gupta |
 | **Course** | B.Tech in Computer Science & Engineering (AI & ML) — First Year |
-| **Institution** | Bosscoder School of Technology |
+| **Institution** | Bosscoder School of Technology, Bangalore |
 | **GitHub** | [@princeguptacse](https://github.com/princeguptacse) |
 
 ---
 
 ## About the Project
 
-This personal portfolio website serves as a central hub showcasing my academic journey, technical skills, projects, achievements, and interests. Designed with a clean, user-friendly layout, it allows visitors to explore every section effortlessly across desktop, tablet, and mobile devices.
-
----
+This personal portfolio website serves as a central hub showcasing my academic journey, technical skills, deployed AI & web projects, achievements, and contact details.
 
 ## Highlights & Features
 
-### User Experience & Design
-* **Fully Responsive Layout:** Adapts smoothly across laptops, tablets, and smartphones.
-* **Dark & Light Mode Switcher:** Lets visitors toggle themes anytime, automatically saving their preference in the browser.
-* **Interactive Navigation Bar:** Provides smooth scrolling between sections and highlights the active section as you scroll.
-
-### Portfolio Sections
-* **Home:** Features a warm welcome message, profile photo, and quick introduction.
-* **About Me:** Shares my story, core interests, hobbies, and career aspirations.
-* **Education Timeline:** Displays my academic background in an easy-to-follow timeline format.
-* **Skills:** Presents technical competencies using clean visual progress bars.
-* **Projects:** Showcases featured work with interactive **View Details** buttons.
-* **Hobbies & Achievements:** Highlights key accomplishments alongside personal interests outside of coding.
-* **Contact Form:** Includes real-time JavaScript validation with instant feedback messages.
-
----
-
-## Built With
-
-| Technology | Purpose |
-| :--- | :--- |
-| **HTML5** | Semantic page structure and layout |
-| **CSS3** | Responsive styling, timeline design, and theme variables |
-| **JavaScript** | Theme persistence, smooth scroll tracking, and form validation |
-| **Visual Studio Code** | Code editor and development environment |
-
----
+* **Persistent Dark & Light Theme:** Saves visitor theme preference in `localStorage` and detects system preference on first visit.
+* **Responsive Navigation & Scroll-Spy:** Collapsible mobile menu (`#menu-btn`) and active section highlighting on scroll.
+* **Featured Projects Grid:** Showcases **VoiceOps Desk**, **AwaazCheck**, **ThreatIQ**, and **Personal Portfolio & WebDevLab** with live demo links, GitHub links, custom SVG thumbnails, and expandable project details.
+* **Validated Contact Form:** Real-time JavaScript validation for name, email format, and message length.
 
 ## Folder Structure
 
 ```text
-portfolio/
-├── index.html          # Main webpage structure
-├── style.css           # Styling, responsive design, and theme rules
-├── profile.jpg         # Profile photograph
-└── README.md           # Project documentation
+Portfolio/
+├── index.html               # Semantic 8-section webpage
+├── style.css                # Responsive styling & theme CSS variables
+├── script.js                # Theme toggle, mobile menu, scroll-spy, details & form validation
+├── profile.jpg              # Profile photograph
+├── images/                  # SVG project preview cards
+│   ├── voiceops-desk.svg
+│   ├── awaazcheck.svg
+│   ├── threatiq.svg
+│   └── portfolio.svg
+└── README.md                # Project documentation
 ```
